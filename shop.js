@@ -1,6 +1,6 @@
 const shopCopy = {
   en: {
-    home:"Home",seasons:"Season History",language:"Choose language",eyebrow:"Live from the current Fortnite Item Shop",title:"Current Item Shop",
+    home:"Home",history:"Fortnite History",language:"Choose language",eyebrow:"Live from the current Fortnite Item Shop",title:"Current Item Shop",
     intro:"Shop listings are fetched from the live Fortnite-API.com community service. This page checks for updates automatically every 15 minutes.",
     refresh:"Refresh shop",loading:"Contacting the shop data service…",updated:"Shop data updated",updatedAt:"Last updated",
     refreshing:"Refreshing the Item Shop…",failed:"Could not load the current Item Shop.",stale:"Showing the last shop data loaded at",
@@ -11,7 +11,7 @@ const shopCopy = {
     timeout:"The shop request timed out. Check your connection and try again.",titleDoc:"Current Fortnite Item Shop | Fortnite Hub"
   },
   fa: {
-    home:"صفحهٔ اصلی",seasons:"تاریخچهٔ فصل‌ها",language:"انتخاب زبان",eyebrow:"دادهٔ زندهٔ آیتم‌شاپ فورتنایت",title:"آیتم‌شاپ فعلی",
+    home:"صفحهٔ اصلی",history:"تاریخچهٔ فورتنایت",language:"انتخاب زبان",eyebrow:"دادهٔ زندهٔ آیتم‌شاپ فورتنایت",title:"آیتم‌شاپ فعلی",
     intro:"فهرست فروشگاه از سرویس زندهٔ جامعهٔ Fortnite-API.com دریافت می‌شود. صفحه هر ۱۵ دقیقه برای به‌روزرسانی بررسی می‌کند.",
     refresh:"به‌روزرسانی فروشگاه",loading:"در حال ارتباط با سرویس فروشگاه…",updated:"اطلاعات فروشگاه به‌روز شد",updatedAt:"آخرین به‌روزرسانی",
     refreshing:"در حال دریافت آیتم‌شاپ…",failed:"دریافت آیتم‌شاپ فعلی ممکن نشد.",stale:"آخرین اطلاعات دریافت‌شده در این زمان نمایش داده می‌شود:",
@@ -22,7 +22,7 @@ const shopCopy = {
     timeout:"درخواست فروشگاه بیش از حد طول کشید. اتصال را بررسی و دوباره تلاش کن.",titleDoc:"آیتم‌شاپ فعلی فورتنایت | Fortnite Hub"
   },
   de: {
-    home:"Startseite",seasons:"Saisonübersicht",language:"Sprache wählen",eyebrow:"Live aus dem aktuellen Fortnite-Item-Shop",title:"Aktueller Item-Shop",
+    home:"Startseite",history:"Fortnite-Geschichte",language:"Sprache wählen",eyebrow:"Live aus dem aktuellen Fortnite-Item-Shop",title:"Aktueller Item-Shop",
     intro:"Die Shop-Angebote werden live vom Community-Dienst Fortnite-API.com geladen. Diese Seite sucht automatisch alle 15 Minuten nach Updates.",
     refresh:"Shop aktualisieren",loading:"Verbindung zum Shop-Dienst…",updated:"Shopdaten aktualisiert",updatedAt:"Zuletzt aktualisiert",
     refreshing:"Der Item-Shop wird aktualisiert…",failed:"Der aktuelle Item-Shop konnte nicht geladen werden.",stale:"Die zuletzt um",
@@ -174,7 +174,7 @@ function setLanguage(language, refresh = true) {
   document.title = text.titleDoc;
   document.getElementById("languageGroup").setAttribute("aria-label",text.language);
   document.getElementById("homeLink").textContent = text.home;
-  document.getElementById("seasonsLink").textContent = text.seasons;
+  document.getElementById("historyLink").textContent = text.history;
   document.getElementById("eyebrow").textContent = text.eyebrow;
   document.getElementById("pageTitle").textContent = text.title;
   document.getElementById("pageIntro").textContent = text.intro;
